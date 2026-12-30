@@ -1,0 +1,5 @@
+# Upstream Comparison Summary (logsas)
+
+- Local source files (0): 
+- Upstream source files (16): LOGSAS.C, LOGSAS.H, SASCHAR.C, SASCMD.C, SASCORE.H, SASFIGHT.C, SASFLOOR.C, SASITEM.C, SASMAGIC.C, SASMEM.H, SASMIND.C, SASSHOP.C, SASTABLE.C, SASTEXT.C, SASVIEW.C, SASWALK.C
+- Filenames differ between byte-exact reconstruction and upstream release; full upstream tree is preserved in `upstream-elwynor/`.
