@@ -40,3 +40,8 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
 - **GitHub Fork Base:** `main` descends directly from `upstream/main` (`elwynor/logsas` v1.24, AGPL-3.0).
 - **Upstream Correspondence:** `elwynor/logsas` is Rick Hadsall's December 2026 13-file C port/restructuring (`LOGSAS.C`, `SASCHAR.C`, `SASCMD.C`, `SASFIGHT.C`, etc.), whereas the shipped 1993 `LOGSAS.DLL` 1.24 binary consists of 9 main units + 12 library objects (`SAS.C`, `SASINTU.C`, `SPACES.C`, `REGCHK.C`, etc.).
 - **Byte-Exact Branch (`byte-exact` / tag `byte-exact-1.24`):** Branched directly from `upstream/main` for clean GitHub fork compatibility; holds the verified byte-exact 1993 `LOGSAS.DLL` 1.24 (BC++ 3.1) build.
+
+## Release Notes (Patched / Dual-Platform)
+
+See [`RELEASE_NOTES.md`](./RELEASE_NOTES.md) for the full sysop changelog, bug fixes, and DOS/NT design choices.
+- **New Worldgroup 3.x NT Port:** Added Worldgroup 3.x NT build (`LOGSAS.DLL`, 118,784 B, 13 units) from official `elwynor/logsas` v1.24 (AGPL-3.0); 1993 DOS byte-exact preserved on `byte-exact` branch.
