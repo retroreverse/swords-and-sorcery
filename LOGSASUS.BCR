@@ -1,9 +1,0 @@
-record=2034 variable=n key=3 page=2048
-
-position=1 length=30 duplicates=n modifiable=n type=zstring alternate=n null=n segment=n
-
-position=31 length=21 duplicates=n modifiable=y type=zstring alternate=n null=n segment=n
-
-position=52 length=2 duplicates=y modifiable=y type=unsigned alternate=n null=n segment=y
-position=54 length=2 duplicates=y modifiable=y type=unsigned alternate=n null=n segment=y
-position=56 length=4 duplicates=y modifiable=y type=unsigned alternate=n null=n segment=n

@@ -1,5 +1,0 @@
-; Filename: LOGSAS_LIB.DEF
-; Swords & Sorcery, originally by Logicom, Inc.
-LIBRARY LOGSAS.DLL
-EXPORTS
-    init__logsas=_init__logsas	@1
