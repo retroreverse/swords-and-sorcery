@@ -33,4 +33,5 @@ if errorlevel 1 exit /b 1
 if errorlevel 1 exit /b 1
 %BC5%\BIN\TLINK32 -V3.10 -Tpd -ap -m -s -L%BC5%\LIB %BC5%\LIB\c0d32.obj obj\LOGSAS.obj+obj\SASCHAR.obj+obj\SASCMD.obj+obj\SASFIGHT.obj+obj\SASFLOOR.obj+obj\SASITEM.obj+obj\SASMAGIC.obj+obj\SASMIND.obj+obj\SASSHOP.obj+obj\SASTABLE.obj+obj\SASTEXT.obj+obj\SASVIEW.obj+obj\SASWALK.obj,out\LOGSAS.DLL,out\LOGSAS.MAP,%BC5%\LIB\cw32mti.lib+%BC5%\LIB\import32.lib+%WGDEV%\LIB\wgserver.lib+%WGDEV%\LIB\galgsbl.lib,LOGSAS.DEF
 if errorlevel 1 exit /b 1
+if exist *.MSG %WGDEV%\BIN\WGSMSX.EXE *.MSG
 echo Built out\LOGSAS.DLL
