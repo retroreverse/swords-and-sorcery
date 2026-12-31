@@ -28,12 +28,11 @@ python3 build.py --target utils  # support utilities only
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
 
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+## Historical Bugs & DOS/NT Notes
 
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+> Original quirks are preserved on the `byte-exact` tag; all applied fixes are listed under **Release Notes** below.
 
 - **Upstream GitHub Release:** `main` is based directly on [`elwynor/logsas`](https://github.com/elwynor/logsas) with its official license preserved; byte-exact baseline is on branch `byte-exact` (tag `byte-exact-1.24`), and the diff is saved in `patches/elwynor-logsas.diff`.
-
 
 ## Upstream Fork & Byte-Exact Derivation Notes
 
